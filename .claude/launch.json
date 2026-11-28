@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "roadmap", "runtimeExecutable": "python", "runtimeArgs": ["-m", "http.server", "5500", "-d", "roadmap"], "port": 5500 }
+  ]
+}
